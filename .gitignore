@@ -1,0 +1,16 @@
+[Bb]in/
+[Oo]bj/
+.vs/
+.vscode/
+.idea/
+artifacts/
+*.user
+*.suo
+*.log
+*.bak
+.env*
+*.pfx
+*.pem
+*.key
+*.csv
+*.zip

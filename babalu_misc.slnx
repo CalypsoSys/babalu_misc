@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="CodeWinDiffer/CodeWinDiffer.csproj" />
+  <Project Path="ConsoleAppExpr/ConsoleAppExpr.csproj" />
+  <Project Path="CsvParser/CsvParser.csproj" />
+  <Project Path="NestedTimer/NestedTimer.csproj" />
+</Solution>
