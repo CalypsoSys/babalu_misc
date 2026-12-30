@@ -14,3 +14,11 @@ artifacts/
 *.key
 *.csv
 *.zip
+
+# Standalone Windows examples
+/WMI/**/packages/
+/WMI/**/x64/
+/WMI/**/x86/
+/WMI/**/Debug/
+/WMI/**/Release/
+*.vcxproj.user
