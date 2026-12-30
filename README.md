@@ -38,6 +38,5 @@ These projects keep their own solutions or package files and are separate from t
 | [WMI/TestWMI](WMI/TestWMI/) | A .NET Framework connection check and a native C++ WMI query for the operating system and available memory. |
 | [WMI/WMITest](WMI/WMITest/) | A Windows Forms example that summarizes local WMI and IIS information. The legacy IIS queries use the optional IIS 6 WMI compatibility provider. |
 | [RegTest](RegTest/) | A .NET 5 registration experiment. Set `REGTEST_URL` to a test endpoint you control. The program sends an empty HTTP POST and checks for a 204 response. |
-| [uigen](uigen/) | A Next.js component generator with a live preview. See its [setup instructions](uigen/README.md) for local configuration. |
 
 The WMI examples use the current Windows account on the local computer.
